@@ -1,0 +1,18 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+# Airtable
+AIRTABLE_BASE_URL = os.getenv("AIRTABLE_BASE_URL")
+AIRTABLE_API_VERSION = os.getenv("AIRTABLE_API_VERSION")
+AIRTABLE_BASE_ID = os.getenv("AIRTABLE_DEFAULT_BASE_ID")
+AIRTABLE_TABLE = os.getenv("AIRTABLE_OSR_CONTRACTS_TABLE")
+AIRTABLE_TOKEN = os.getenv("AIRTABLE_PERSONAL_ACCESS_TOKEN")
+
+# MySQL
+MYSQL_HOST = os.getenv("MYSQL_HOST")
+MYSQL_USER = os.getenv("MYSQL_USER")
+MYSQL_PASSWORD = os.getenv("MYSQL_PASSWORD")
+MYSQL_DATABASE = os.getenv("MYSQL_DATABASE")
+MYSQL_PORT = int(os.getenv("MYSQL_PORT", 3306))
